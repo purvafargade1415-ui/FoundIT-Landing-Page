@@ -1,0 +1,476 @@
+/* ==========================
+   RESET
+========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ==========================
+   GLOBAL
+========================== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0e0e0e;        /* dark background */
+  color: #f0f0f0;             /* light text */
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Small purple label above headings */
+.label {
+  color: #a78bfa;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+.btn-primary {
+  background: #7c3aed;        /* purple */
+  color: white;
+  padding: 13px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn-primary:hover {
+  background: #6d28d9;
+  transform: translateY(-2px);  /* slight lift on hover */
+}
+
+.btn-outline {
+  border: 2px solid #444;
+  color: #f0f0f0;
+  padding: 13px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.2s;
+}
+
+.btn-outline:hover {
+  border-color: #7c3aed;
+  color: #a78bfa;
+}
+
+.btn-small {
+  background: #7c3aed;
+  color: white;
+  padding: 9px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.btn-small:hover {
+  background: #6d28d9;
+}
+
+/* ==========================
+   HEADER
+========================== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #0e0e0e;
+  border-bottom: 1px solid #1f1f1f;  /* subtle border */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #888;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: #f0f0f0;
+}
+
+/* ==========================
+   HERO
+========================== */
+.hero {
+  text-align: center;
+  padding: 100px 20px 80px;
+  background: #0e0e0e;
+}
+
+/* Green live badge */
+.hero-badge {
+  display: inline-block;
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  color: #888;
+  font-size: 13px;
+  padding: 6px 16px;
+  border-radius: 50px;
+  margin-bottom: 28px;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 20px;
+  color: #ffffff;
+  letter-spacing: -1px;      /* tight heading looks modern */
+}
+
+/* Purple highlight word */
+.hero h1 span {
+  color: #a78bfa;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #888;
+  max-width: 500px;
+  margin: 0 auto 36px;
+}
+
+/* Button row */
+.hero-btns {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+/* Pill tags */
+.hero-tags {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-tags span {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  color: #888;
+  padding: 7px 16px;
+  border-radius: 50px;
+  font-size: 13px;
+}
+
+/* ==========================
+   HOW IT WORKS
+========================== */
+.how {
+  padding: 90px 40px;
+  text-align: center;
+  background: #111111;        /* slightly lighter dark */
+  border-top: 1px solid #1f1f1f;
+  border-bottom: 1px solid #1f1f1f;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.step {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+  padding: 36px 24px;
+  width: 260px;
+  transition: border-color 0.2s, transform 0.2s;
+  position: relative;
+}
+
+.step:hover {
+  border-color: #7c3aed;
+  transform: translateY(-4px);  /* card lifts on hover */
+}
+
+/* Big faded step number */
+.step-num {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #2a2a2a;             /* very faded, background feel */
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.step-icon {
+  font-size: 32px;
+  margin-bottom: 14px;
+}
+
+.step h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.step p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* ==========================
+   FEATURES
+========================== */
+.features {
+  padding: 90px 40px;
+  text-align: center;
+  background: #0e0e0e;
+}
+
+/* 3 column grid */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+  padding: 28px 22px;
+  text-align: left;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.feature-card:hover {
+  border-color: #7c3aed;
+  transform: translateY(-3px);
+}
+
+.ficon {
+  font-size: 28px;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.feature-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* ==========================
+   STATS
+========================== */
+.stats {
+  background: #7c3aed;        /* solid purple section */
+  padding: 70px 40px;
+  display: flex;
+  justify-content: center;
+  gap: 64px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 6px;
+  letter-spacing: -1px;
+}
+
+.stat p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* ==========================
+   CTA
+========================== */
+.cta {
+  padding: 100px 20px;
+  text-align: center;
+  background: #111111;
+  border-top: 1px solid #1f1f1f;
+}
+
+.cta h2 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+}
+
+/* Purple highlight in CTA heading */
+.cta h2 span {
+  color: #a78bfa;
+}
+
+.cta p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 32px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+.footer {
+  background: #0a0a0a;
+  color: #666;
+  padding: 52px 40px 0;
+  border-top: 1px solid #1f1f1f;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding-bottom: 40px;
+}
+
+.footer-brand .logo {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  color: #555;
+  max-width: 200px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 52px;
+  flex-wrap: wrap;
+}
+
+.footer-col h4 {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.footer-col a {
+  display: block;
+  color: #555;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 10px;
+  transition: color 0.2s;
+}
+
+.footer-col a:hover {
+  color: #ffffff;
+}
+
+.footer-bottom {
+  border-top: 1px solid #1a1a1a;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.footer-bottom a {
+  color: #555;
+  text-decoration: none;
+  margin-left: 16px;
+  transition: color 0.2s;
+}
+
+.footer-bottom a:hover {
+  color: #ffffff;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+@media (max-width: 768px) {
+  .header {
+    padding: 16px 20px;
+  }
+
+  /* Hide nav links, keep button */
+  .nav a:not(.btn-small) {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  /* 1 column on mobile */
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    gap: 36px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-bottom a {
+    margin-left: 8px;
+  }
+}
